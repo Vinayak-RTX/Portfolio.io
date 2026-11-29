@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ===== Basic page setup ===== -->
+  <meta charset="UTF-8">
+  <!-- This line makes the page scale correctly on phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Vinayak, B.Tech CSE (AI) student at KIET Group of Institutions, Ghaziabad.">
+  <title>Vinayak | Portfolio</title>
+
+  <!-- Google Fonts: one display font for headings, one clean font for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Our own stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- "Skip link": lets keyboard users jump straight past the menu -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+
+      <!-- Logo: photo + name in the top-left corner -->
+      <a href="#home" class="logo" aria-label="Vinayak, back to top">
+        <img src="vinayak-logo.jpg" alt="Photo of Vinayak" class="logo-img" width="44" height="44">
+        <span class="logo-text">Vinayak</span>
+      </a>
+
+      <!-- Hamburger button (only visible on small screens) -->
+      <button class="nav-toggle" id="navToggle"
+              aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Navigation links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== HERO / INTRO ===================== -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <p class="eyebrow">// SYSTEM ONLINE</p>
+        <h1 class="hero-title">
+          Hi, I'm <span class="accent">Vinayak</span>.
+        </h1>
+        <p class="hero-sub">
+          B.Tech student in Computer Science &amp; Engineering (Artificial Intelligence),
+          learning to build smart things one line of code at a time.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+        </div>
+      </div>
+
+      <!-- Decorative spinning gear (hidden from screen readers) -->
+      <div class="gear" aria-hidden="true">
+        <svg viewBox="0 0 100 100">
+          <path d="M50 30a20 20 0 1 0 0.01 0z M46 4h8l2 12 7 3 10-7 6 6-7 10 3 7 12 2v8l-12 2-3 7 7 10-6 6-10-7-7 3-2 12h-8l-2-12-7-3-10 7-6-6 7-10-3-7-12-2v-8l12-2 3-7-7-10 6-6 10 7 7-3z"
+                fill="none" stroke="currentColor" stroke-width="2"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title"><span class="num">01</span> About Me</h2>
+
+        <div class="card about-card reveal">
+          <p>
+            I'm Vinayak, a beginner B.Tech student pursuing Computer Science and Engineering
+            with a specialisation in Artificial Intelligence at KIET Group of Institutions, Ghaziabad.
+            I'm building my foundations in programming and exploring how AI tools can
+            solve everyday problems.
+          </p>
+
+          <!-- Hidden extra details, shown/hidden by the button using JavaScript -->
+          <div class="more-info" id="moreInfo" hidden>
+            <p>
+              Right now I'm focused on strengthening my problem-solving with C++,
+              writing practical scripts in Python, and learning how to write clear,
+              effective prompts for AI models. I enjoy learning by building small
+              projects and improving them step by step.
+            </p>
+            <!-- Edit this list with your own interests -->
+            <ul class="tag-list">
+              <li>Artificial Intelligence</li>
+              <li>Robotics</li>
+              <li>Automobiles</li>
+              <li>Problem Solving</li>
+            </ul>
+          </div>
+
+          <button class="btn btn-ghost btn-small" id="toggleMore"
+                  aria-expanded="false" aria-controls="moreInfo">
+            Show more
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EDUCATION ===================== -->
+    <section class="section" id="education">
+      <div class="container">
+        <h2 class="section-title"><span class="num">02</span> Education</h2>
+
+        <!-- Timeline of qualifications -->
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="card">
+              <p class="timeline-meta">Currently pursuing</p>
+              <h3>B.Tech, Computer Science &amp; Engineering (Artificial Intelligence)</h3>
+              <p>KIET Group of Institutions, Ghaziabad</p>
+            </div>
+          </li>
+          <!-- TIP: Copy the <li> block above to add your Class 12 and Class 10 details -->
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section-title"><span class="num">03</span> Skills</h2>
+        <p class="section-note">Tools and topics I'm learning and practising.</p>
+
+        <ul class="skills-grid">
+          <li class="skill reveal">
+            <span class="skill-icon" aria-hidden="true">{ }</span>
+            <h3>C++</h3>
+            <p>Core syntax, loops, functions and problem solving.</p>
+          </li>
+          <li class="skill reveal">
+            <span class="skill-icon" aria-hidden="true">Py</span>
+            <h3>Python</h3>
+            <p>Scripting, basic data handling and automation.</p>
+          </li>
+          <li class="skill reveal">
+            <span class="skill-icon" aria-hidden="true">&gt;_</span>
+            <h3>Prompt Engineering</h3>
+            <p>Writing clear, structured prompts for AI models.</p>
+          </li>
+          <li class="skill reveal">
+            <span class="skill-icon" aria-hidden="true">&lt;/&gt;</span>
+            <h3>HTML &amp; CSS</h3>
+            <p>Building and styling responsive web pages.</p>
+          </li>
+          <li class="skill reveal">
+            <span class="skill-icon" aria-hidden="true">JS</span>
+            <h3>JavaScript</h3>
+            <p>Adding interactivity like forms and menus.</p>
+          </li>
+          <li class="skill reveal">
+            <span class="skill-icon" aria-hidden="true">⌥</span>
+            <h3>Git &amp; GitHub</h3>
+            <p>Version control and sharing code.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section-title"><span class="num">04</span> Projects</h2>
+        <!-- Honest note: these are examples to replace with real work -->
+        <p class="section-note">
+          These are <strong>sample starter projects</strong>, ideas I plan to build.
+          Replace them with your own work as you complete it.
+        </p>
+
+        <div class="projects-grid">
+          <article class="project reveal">
+            <span class="badge">Sample Project</span>
+            <h3>Student Grade Calculator</h3>
+            <p>A C++ console program that takes marks for several subjects and calculates the total, percentage and grade.</p>
+            <ul class="tag-list small">
+              <li>C++</li><li>Logic</li>
+            </ul>
+          </article>
+
+          <article class="project reveal">
+            <span class="badge">Sample Project</span>
+            <h3>Python Expense Tracker</h3>
+            <p>A simple script to add daily expenses, save them to a file and show a monthly summary.</p>
+            <ul class="tag-list small">
+              <li>Python</li><li>File Handling</li>
+            </ul>
+          </article>
+
+          <article class="project reveal">
+            <span class="badge">Sample Project</span>
+            <h3>AI Prompt Library</h3>
+            <p>A small web page that collects useful prompt templates for studying, coding and writing, with a copy button for each.</p>
+            <ul class="tag-list small">
+              <li>Prompt Engineering</li><li>HTML/CSS/JS</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section-title"><span class="num">05</span> Contact</h2>
+        <p class="section-note">Have a question or an idea? Send me a message.</p>
+
+        <!-- novalidate = we handle validation ourselves in JavaScript -->
+        <form class="contact-form card" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name"
+                   aria-describedby="nameError">
+            <p class="error" id="nameError" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email"
+                   aria-describedby="emailError">
+            <p class="error" id="emailError" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5"
+                      aria-describedby="messageError"></textarea>
+            <p class="error" id="messageError" aria-live="polite"></p>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Submit</button>
+
+          <!-- Confirmation message (filled in by JavaScript) -->
+          <p class="form-success" id="formSuccess" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Vinayak. Built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#home" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Our JavaScript, loaded last so the HTML exists before the script runs -->
+  <script src="script.js"></script>
+</body>
+</html>
